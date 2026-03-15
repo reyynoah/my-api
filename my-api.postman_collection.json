@@ -1,0 +1,288 @@
+{
+  "info": {
+    "_postman_id": "238cfd63-1447-4a0c-a2bc-d8e56524c6a2",
+    "name": "my-api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52355867",
+    "_collection_link": "https://go.postman.co/collection/52355867-238cfd63-1447-4a0c-a2bc-d8e56524c6a2?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/register?name=noahrey&email=noah@gmail.com&password=noah12345",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "register"
+          ],
+          "query": [
+            {
+              "key": "name",
+              "value": "noahrey",
+              "type": "text"
+            },
+            {
+              "key": "email",
+              "value": "noah@gmail.com",
+              "type": "text"
+            },
+            {
+              "key": "password",
+              "value": "noah12345",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/login?email=noah@gmail.com&password=noah12345",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "login"
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": "noah@gmail.com",
+              "type": "text"
+            },
+            {
+              "key": "password",
+              "value": "noah12345",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "1|ElTEfP2vOjX5E8TshLKbv5UEOsmiLP4AJ7gAzHVkb14dd515",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "Elektronik",
+              "type": "text",
+              "uuid": "e4286cbf-2db2-4428-8710-f3eb9d885386"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/categories",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "categories"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/categories?name=Elektronik",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "categories"
+          ],
+          "query": [
+            {
+              "key": "name",
+              "value": "Elektronik",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "category_id",
+              "value": "1",
+              "type": "text",
+              "uuid": "7a9a0033-3f29-4188-a80d-1f433dbbbb90"
+            },
+            {
+              "key": "name",
+              "value": "Laptop Gaming",
+              "type": "text",
+              "uuid": "a8af8533-339a-45ae-a6a3-851418570f02"
+            },
+            {
+              "key": "price",
+              "value": "15000000",
+              "type": "text",
+              "uuid": "5a095a8a-b3ae-4bf6-85c2-de6a0c05dd33"
+            },
+            {
+              "key": "stock",
+              "value": "10",
+              "type": "text",
+              "uuid": "5965f08c-d012-445e-9fcd-7f6d9d7002d9"
+            },
+            {
+              "key": "description",
+              "value": "Spesifikasi dewa",
+              "type": "text",
+              "uuid": "04167e0f-8d18-49cc-9e1e-2966cf9dead3"
+            },
+            {
+              "key": "image",
+              "type": "file",
+              "uuid": "021868d8-fbb3-4f55-9ff3-071a9d89a29c",
+              "src": "/D:/downloads/images.jpg"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/products",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/products",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "products"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "1|ElTEfP2vOjX5E8TshLKbv5UEOsmiLP4AJ7gAzHVkb14dd515",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ]
+}
